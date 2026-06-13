@@ -1,0 +1,21 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": ".NET Launch GameStore.Api",
+      "type": "coreclr",
+      "request": "launch",
+      "program": "${workspaceFolder}/GameStore.Api/bin/Debug/net10.0/GameStore.Api.dll",
+      "args": [],
+      "cwd": "${workspaceFolder}/GameStore.Api",
+      "stopAtEntry": false,
+      "serverReadyAction": {
+        "action": "openExternally",
+        "pattern": "\\bNow listening on:\\s+(https?://\\S+)"
+      },
+      "env": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      }
+    }
+  ]
+}
