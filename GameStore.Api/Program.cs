@@ -1,14 +1,19 @@
 using Gamestore.Api.Endpoints;
 using GameStore.Api.Data;
+using GameStore.Api.Models;
 
 var builder = WebApplication.CreateBuilder(args);
 
-var connString = "Data Source=GameStore.db";
-builder.Services.AddSqlite<GameStoreContext>(connString);
+
+
+
 
 builder.Services.AddValidation();
+builder.AddGameStoreDB();
 var app = builder.Build();
 
 app.MaGameStoreEdnpoints();
+
+app.MigrateDb();
 
 app.Run();
